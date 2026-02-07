@@ -1,0 +1,44 @@
+{
+  "workflow_name": "Stock Market Analysis Hub",
+  "pattern": "Manager-Subagent",
+  "created_at": "2026-02-07T00:00:00.000Z",
+  "agents": {
+    "manager": {
+      "agent_id": "6986eeeb1b20cb762a3de025",
+      "name": "Market Analysis Coordinator",
+      "type": "manager",
+      "description": "Coordinates the complete market analysis workflow by routing requests to specialized sub-agents",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6986ee8914a9517b94c5d26e",
+        "name": "Tweet Collector Agent",
+        "type": "sub-agent",
+        "description": "Searches and collects recent tweets related to specified stock tickers using Twitter API",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "integrations": ["Twitter (TWITTER_RECENT_SEARCH)"]
+      },
+      {
+        "agent_id": "6986eea295535c4535914048",
+        "name": "Sentiment Analyzer Agent",
+        "type": "sub-agent",
+        "description": "Analyzes collected tweets to determine market sentiment (bullish/bearish/neutral)",
+        "provider": "Anthropic",
+        "model": "claude-sonnet-4-5"
+      },
+      {
+        "agent_id": "6986eec7a2547cc9271e7d1b",
+        "name": "Report Generator Agent",
+        "type": "sub-agent",
+        "description": "Generates comprehensive, student-friendly insight reports",
+        "provider": "OpenAI",
+        "model": "gpt-4.1"
+      }
+    ]
+  },
+  "workflow_status": "active",
+  "total_agents": 4
+}

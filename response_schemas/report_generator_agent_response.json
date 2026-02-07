@@ -1,0 +1,194 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "6986eec7a2547cc9271e7d1b",
+  "agent_purpose": "report_generation",
+  "description": "Generates comprehensive student-friendly market analysis reports with executive summary, sentiment overview, trends, influencers, market signals, learning takeaways, data summary, and recommendations. Returns JSON with status, detailed result object, and metadata.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "report_title": "string",
+      "generated_at": "string",
+      "executive_summary": "string",
+      "sentiment_overview": {
+        "overall_sentiment": "string",
+        "confidence_level": "string",
+        "summary": "string"
+      },
+      "key_trends": [
+        {
+          "trend": "string",
+          "description": "string",
+          "significance": "string"
+        }
+      ],
+      "influential_voices": [
+        {
+          "username": "string",
+          "key_message": "string",
+          "impact": "string"
+        }
+      ],
+      "market_signals": [
+        {
+          "signal": "string",
+          "implication": "string",
+          "action_consideration": "string"
+        }
+      ],
+      "learning_takeaways": [
+        "string"
+      ],
+      "data_summary": {
+        "total_tweets_analyzed": "number",
+        "sentiment_distribution": "string",
+        "analysis_period": "string"
+      },
+      "recommendations": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "report_title": "Market Analysis Report: S&P 500",
+      "generated_at": "2024-06-21T14:00:00Z",
+      "executive_summary": "This report analyzes recent Twitter discussions and sentiment around the S&P 500 index. Sentiment is slightly bullish, with optimism about upcoming earnings and economic recovery. Key topics include Federal Reserve policy, inflation concerns, and major tech stock movements. The overall tone suggests cautious optimism, with several influential voices underscoring both opportunities and risks in the current market environment.",
+      "sentiment_overview": {
+        "overall_sentiment": "BULLISH",
+        "confidence_level": "MEDIUM",
+        "summary": "The majority of tweets (53%) express optimism about market growth, particularly focusing on strong performances in the technology and consumer sectors. Some concerns remain about inflation and interest rates, but positive earnings reports have boosted overall sentiment."
+      },
+      "key_trends": [
+        {
+          "trend": "Earnings Season Performance",
+          "description": "Discussion revolves around better-than-expected earnings, especially among large-cap tech companies.",
+          "significance": "Positive earnings can drive market rallies and build investor confidence."
+        },
+        {
+          "trend": "Federal Reserve Policy Outlook",
+          "description": "Tweets are debating potential rate cuts in the late summer.",
+          "significance": "The Fed's interest rate decisions impact market liquidity and investor sentiment."
+        },
+        {
+          "trend": "Inflation and Economic Data",
+          "description": "Ongoing discussion about inflation rates and their effect on consumer spending.",
+          "significance": "High inflation can reduce company profits and affect stock prices."
+        }
+      ],
+      "influential_voices": [
+        {
+          "username": "@MarketGuru",
+          "key_message": "Recommending caution and diversification despite recent market highs.",
+          "impact": "Encourages followers to avoid overexposure to a single sector."
+        },
+        {
+          "username": "@Finance101",
+          "key_message": "Highlighting strong tech earnings as a driver for S&P 500 growth.",
+          "impact": "Helps new investors focus on leading indicators."
+        }
+      ],
+      "market_signals": [
+        {
+          "signal": "Increase in Bullish Tweets",
+          "implication": "Positive social sentiment may correlate with short-term price increases.",
+          "action_consideration": "Consider monitoring buy opportunities, but stay alert for potential corrections."
+        },
+        {
+          "signal": "Heightened Interest in Federal Reserve Meetings",
+          "implication": "Policy announcements could trigger volatility.",
+          "action_consideration": "Stay updated on official statements and adjust trading plans accordingly."
+        }
+      ],
+      "learning_takeaways": [
+        "Social media sentiment can provide early signals of market mood changes.",
+        "It's important to analyze both optimistic and cautious viewpoints before making decisions.",
+        "Understanding macroeconomic factors, like inflation and central bank policy, helps interpret market movements."
+      ],
+      "data_summary": {
+        "total_tweets_analyzed": 1500,
+        "sentiment_distribution": "53% bullish, 27% bearish, 20% neutral",
+        "analysis_period": "2024-06-14 to 2024-06-20"
+      },
+      "recommendations": "For students and novice traders, closely follow both news and social media trends, but always cross-check information from multiple sources. Practice analyzing sentiment changes and relate them to market movements for deeper understanding."
+    },
+    "metadata": {
+      "agent_name": "Report Generator Agent",
+      "timestamp": "2024-06-21T14:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:54:12.093523",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "report_title": "Market Analysis Report: S&P 500",
+      "generated_at": "2024-06-21T14:00:00Z",
+      "executive_summary": "This report analyzes recent Twitter discussions and sentiment around the S&P 500 index. Sentiment is slightly bullish, with optimism about upcoming earnings and economic recovery. Key topics include Federal Reserve policy, inflation concerns, and major tech stock movements. The overall tone suggests cautious optimism, with several influential voices underscoring both opportunities and risks in the current market environment.",
+      "sentiment_overview": {
+        "overall_sentiment": "BULLISH",
+        "confidence_level": "MEDIUM",
+        "summary": "The majority of tweets (53%) express optimism about market growth, particularly focusing on strong performances in the technology and consumer sectors. Some concerns remain about inflation and interest rates, but positive earnings reports have boosted overall sentiment."
+      },
+      "key_trends": [
+        {
+          "trend": "Earnings Season Performance",
+          "description": "Discussion revolves around better-than-expected earnings, especially among large-cap tech companies.",
+          "significance": "Positive earnings can drive market rallies and build investor confidence."
+        },
+        {
+          "trend": "Federal Reserve Policy Outlook",
+          "description": "Tweets are debating potential rate cuts in the late summer.",
+          "significance": "The Fed's interest rate decisions impact market liquidity and investor sentiment."
+        },
+        {
+          "trend": "Inflation and Economic Data",
+          "description": "Ongoing discussion about inflation rates and their effect on consumer spending.",
+          "significance": "High inflation can reduce company profits and affect stock prices."
+        }
+      ],
+      "influential_voices": [
+        {
+          "username": "@MarketGuru",
+          "key_message": "Recommending caution and diversification despite recent market highs.",
+          "impact": "Encourages followers to avoid overexposure to a single sector."
+        },
+        {
+          "username": "@Finance101",
+          "key_message": "Highlighting strong tech earnings as a driver for S&P 500 growth.",
+          "impact": "Helps new investors focus on leading indicators."
+        }
+      ],
+      "market_signals": [
+        {
+          "signal": "Increase in Bullish Tweets",
+          "implication": "Positive social sentiment may correlate with short-term price increases.",
+          "action_consideration": "Consider monitoring buy opportunities, but stay alert for potential corrections."
+        },
+        {
+          "signal": "Heightened Interest in Federal Reserve Meetings",
+          "implication": "Policy announcements could trigger volatility.",
+          "action_consideration": "Stay updated on official statements and adjust trading plans accordingly."
+        }
+      ],
+      "learning_takeaways": [
+        "Social media sentiment can provide early signals of market mood changes.",
+        "It's important to analyze both optimistic and cautious viewpoints before making decisions.",
+        "Understanding macroeconomic factors, like inflation and central bank policy, helps interpret market movements."
+      ],
+      "data_summary": {
+        "total_tweets_analyzed": 1500,
+        "sentiment_distribution": "53% bullish, 27% bearish, 20% neutral",
+        "analysis_period": "2024-06-14 to 2024-06-20"
+      },
+      "recommendations": "For students and novice traders, closely follow both news and social media trends, but always cross-check information from multiple sources. Practice analyzing sentiment changes and relate them to market movements for deeper understanding."
+    },
+    "metadata": {
+      "agent_name": "Report Generator Agent",
+      "timestamp": "2024-06-21T14:00:00Z"
+    }
+  }
+}

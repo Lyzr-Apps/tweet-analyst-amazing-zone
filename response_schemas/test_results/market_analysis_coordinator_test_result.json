@@ -1,0 +1,15 @@
+{
+  "agent_name": "Market Analysis Coordinator",
+  "agent_id": "6986eeeb1b20cb762a3de025",
+  "test_message": "Analyze market sentiment for $AAPL stock over the last 7 days",
+  "expected_purpose": "manager",
+  "timestamp": "2026-02-07T07:52:40.059647",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Unfortunately, there is currently an error connecting to the Tweet Collector Agent, making it impossible to retrieve tweets related to $AAPL for the last 7 days. Without this data, I cannot proceed with the sentiment analysis and report generation.\n\nWould you like to retry, specify a different source, or narrow your query in any way?"
+  },
+  "raw_response": "Unfortunately, there is currently an error connecting to the Tweet Collector Agent, making it impossible to retrieve tweets related to $AAPL for the last 7 days. Without this data, I cannot proceed with the sentiment analysis and report generation.\n\nWould you like to retry, specify a different source, or narrow your query in any way?"
+}

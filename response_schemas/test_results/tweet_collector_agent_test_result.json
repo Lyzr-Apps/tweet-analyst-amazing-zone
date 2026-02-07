@@ -1,0 +1,23 @@
+{
+  "agent_name": "Tweet Collector Agent",
+  "agent_id": "6986ee8914a9517b94c5d26e",
+  "test_message": "Search for recent tweets about $TSLA stock",
+  "expected_purpose": "tweet_collection",
+  "timestamp": "2026-02-07T07:52:47.335767",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "query": "$TSLA",
+      "tweet_count": 0,
+      "tweets": [],
+      "date_range": "N/A"
+    },
+    "metadata": {
+      "agent_name": "Tweet Collector Agent",
+      "timestamp": "2024-06-09T13:44:28Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"query\": \"$TSLA\",\n    \"tweet_count\": 0,\n    \"tweets\": [],\n    \"date_range\": \"N/A\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Tweet Collector Agent\",\n    \"timestamp\": \"2024-06-09T13:44:28Z\"\n  }\n}"
+}

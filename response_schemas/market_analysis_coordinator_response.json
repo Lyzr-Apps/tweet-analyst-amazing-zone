@@ -1,0 +1,59 @@
+{
+  "agent_name": "Market Analysis Coordinator",
+  "agent_id": "6986eeeb1b20cb762a3de025",
+  "agent_purpose": "manager",
+  "description": "Manager agent that coordinates tweet collection, sentiment analysis, and report generation for stock market analysis. Returns conversational text responses explaining coordination status.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "final_output": "object (aggregated result from sub-agents)",
+      "sub_agent_results": [
+        {
+          "agent_name": "string",
+          "status": "string",
+          "output": "object"
+        }
+      ],
+      "summary": "string",
+      "workflow_completed": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)",
+      "sub_agents_used": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "final_output": {
+        "aggregated": "data from all sub-agents"
+      },
+      "sub_agent_results": [
+        {
+          "agent_name": "Sub-Agent 1",
+          "status": "success",
+          "output": {
+            "data": "result"
+          }
+        }
+      ],
+      "summary": "All sub-agents completed successfully",
+      "workflow_completed": true
+    },
+    "metadata": {
+      "agent_name": "Market Analysis Coordinator",
+      "timestamp": "2025-01-15T10:30:00Z",
+      "sub_agents_used": [
+        "Sub-Agent 1"
+      ]
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "raw_test_response": "To begin, could you please specify the stock ticker (e.g., AAPL), market topic, or keywords you'd like analyzed? Also, let me know the date range for the analysis if you have one in mind. This information is necessary to start collecting relevant tweets and conducting the market analysis.",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}

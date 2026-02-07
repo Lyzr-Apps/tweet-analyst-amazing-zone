@@ -1,0 +1,128 @@
+{
+  "agent_name": "Tweet Collector Agent",
+  "agent_id": "6986ee8914a9517b94c5d26e",
+  "agent_purpose": "tweet_collection",
+  "description": "Collects tweets based on stock symbols and returns structured data with query details, tweet count, and tweet array. Returns JSON with status, result object containing query/tweet_count/tweets/date_range, and metadata.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "query": "string",
+      "tweet_count": "number",
+      "tweets": [
+        {
+          "id": "string",
+          "text": "string",
+          "author": "string",
+          "created_at": "string",
+          "metrics": {
+            "likes": "number",
+            "retweets": "number",
+            "replies": "number"
+          }
+        }
+      ],
+      "date_range": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "query": "$AAPL",
+      "tweet_count": 3,
+      "tweets": [
+        {
+          "id": "1701234567890123456",
+          "text": "Apple ($AAPL) earnings beat estimates again. Strong demand for iPhones is boosting profits! \ud83d\udcc8",
+          "author": "finance_guru",
+          "created_at": "2024-06-09T15:45:00Z",
+          "metrics": {
+            "likes": 247,
+            "retweets": 51,
+            "replies": 23
+          }
+        },
+        {
+          "id": "1701234567890123457",
+          "text": "$AAPL looking bullish after today's rally. Watching for a breakout above $200 #stocks #Apple",
+          "author": "investor_tips",
+          "created_at": "2024-06-09T14:20:10Z",
+          "metrics": {
+            "likes": 86,
+            "retweets": 18,
+            "replies": 5
+          }
+        },
+        {
+          "id": "1701234567890123458",
+          "text": "Is Apple ($AAPL) overvalued at current levels? I'm staying cautious until we see more from their product lineup.",
+          "author": "marketwatcher22",
+          "created_at": "2024-06-09T13:55:42Z",
+          "metrics": {
+            "likes": 35,
+            "retweets": 7,
+            "replies": 3
+          }
+        }
+      ],
+      "date_range": "2024-06-02 to 2024-06-09"
+    },
+    "metadata": {
+      "agent_name": "Tweet Collector Agent",
+      "timestamp": "2024-06-09T16:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:53:49.176454",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "query": "$AAPL",
+      "tweet_count": 3,
+      "tweets": [
+        {
+          "id": "1701234567890123456",
+          "text": "Apple ($AAPL) earnings beat estimates again. Strong demand for iPhones is boosting profits! \ud83d\udcc8",
+          "author": "finance_guru",
+          "created_at": "2024-06-09T15:45:00Z",
+          "metrics": {
+            "likes": 247,
+            "retweets": 51,
+            "replies": 23
+          }
+        },
+        {
+          "id": "1701234567890123457",
+          "text": "$AAPL looking bullish after today's rally. Watching for a breakout above $200 #stocks #Apple",
+          "author": "investor_tips",
+          "created_at": "2024-06-09T14:20:10Z",
+          "metrics": {
+            "likes": 86,
+            "retweets": 18,
+            "replies": 5
+          }
+        },
+        {
+          "id": "1701234567890123458",
+          "text": "Is Apple ($AAPL) overvalued at current levels? I'm staying cautious until we see more from their product lineup.",
+          "author": "marketwatcher22",
+          "created_at": "2024-06-09T13:55:42Z",
+          "metrics": {
+            "likes": 35,
+            "retweets": 7,
+            "replies": 3
+          }
+        }
+      ],
+      "date_range": "2024-06-02 to 2024-06-09"
+    },
+    "metadata": {
+      "agent_name": "Tweet Collector Agent",
+      "timestamp": "2024-06-09T16:00:00Z"
+    }
+  }
+}

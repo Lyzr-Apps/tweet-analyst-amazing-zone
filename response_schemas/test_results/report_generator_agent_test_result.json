@@ -1,0 +1,69 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "6986eec7a2547cc9271e7d1b",
+  "test_message": "Generate a student-friendly report based on this analysis: 150 tweets collected, 62% bullish sentiment, trending topics: earnings, delivery numbers, key influencers: @elonmusk",
+  "expected_purpose": "report_generation",
+  "timestamp": "2026-02-07T07:53:14.821946",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "report_title": "Market Analysis Report: Social Sentiment Insights",
+      "generated_at": "2024-06-10T12:00:00Z",
+      "executive_summary": "This report examines the sentiment and key conversations from 150 tweets, focusing on recent discussions around earnings and delivery numbers. The majority sentiment is bullish, suggesting optimism among social media participants. Insights from notable voices, including @elonmusk, are influencing the market outlook.",
+      "sentiment_overview": {
+        "overall_sentiment": "BULLISH",
+        "confidence_level": "MEDIUM",
+        "summary": "62% of tweets expressed a bullish (optimistic) view, indicating that most participants expect positive market performance. This sentiment is moderately strong, showing market confidence but not an overwhelming consensus."
+      },
+      "key_trends": [
+        {
+          "trend": "Earnings",
+          "description": "Many tweets discuss recent or upcoming company earnings reports.",
+          "significance": "Earnings reports often impact stock prices as they reveal a company's financial health and profitability."
+        },
+        {
+          "trend": "Delivery Numbers",
+          "description": "Numerous posts are focused on delivery statistics, likely related to product shipments or service completions.",
+          "significance": "Strong delivery numbers can signal operational success and drive investor confidence."
+        }
+      ],
+      "influential_voices": [
+        {
+          "username": "@elonmusk",
+          "key_message": "Highlighted positive outlook and potential growth, particularly tied to operational performance.",
+          "impact": "As a widely followed and influential figure, Elon Musk's comments can sway market sentiment significantly."
+        }
+      ],
+      "market_signals": [
+        {
+          "signal": "Majority bullish sentiment",
+          "implication": "Market participants are optimistic about near-future performance.",
+          "action_consideration": "Students and new traders might research whether optimistic sentiment aligns with financial fundamentals before making decisions."
+        },
+        {
+          "signal": "Focus on earnings and deliveries",
+          "implication": "Upcoming reports/data releases could be major price movers.",
+          "action_consideration": "Monitor official announcements and compare them to expectations."
+        }
+      ],
+      "learning_takeaways": [
+        "Social media sentiment can provide early signals on market mood, but it should not be the only factor for decisions.",
+        "Key influencers like @elonmusk often shape public opinion\u2014students should learn to identify credible sources.",
+        "Understanding why topics like earnings and deliveries matter helps interpret market reactions."
+      ],
+      "data_summary": {
+        "total_tweets_analyzed": 150,
+        "sentiment_distribution": "62% bullish, 38% bearish/neutral",
+        "analysis_period": "Recent Period (Exact dates not specified)"
+      },
+      "recommendations": "Students should use social media sentiment as a supplementary tool. Cross-check bullish trends with company reports and news. Always question whether optimism is justified by data, and learn how influential voices affect the crowd\u2019s psychology. Practice tracking trending topics, such as earnings and delivery numbers, to understand how they relate to actual stock movements. For a clearer view, create simple charts showing changes in sentiment and tweet volumes over time."
+    },
+    "metadata": {
+      "agent_name": "Report Generator Agent",
+      "timestamp": "2024-06-10T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"report_title\": \"Market Analysis Report: Social Sentiment Insights\",\n    \"generated_at\": \"2024-06-10T12:00:00Z\",\n    \"executive_summary\": \"This report examines the sentiment and key conversations from 150 tweets, focusing on recent discussions around earnings and delivery numbers. The majority sentiment is bullish, suggesting optimism among social media participants. Insights from notable voices, including @elonmusk, are influencing the market outlook.\",\n    \"sentiment_overview\": {\n      \"overall_sentiment\": \"BULLISH\",\n      \"confidence_level\": \"MEDIUM\",\n      \"summary\": \"62% of tweets expressed a bullish (optimistic) view, indicating that most participants expect positive market performance. This sentiment is moderately strong, showing market confidence but not an overwhelming consensus.\"\n    },\n    \"key_trends\": [\n      {\n        \"trend\": \"Earnings\",\n        \"description\": \"Many tweets discuss recent or upcoming company earnings reports.\",\n        \"significance\": \"Earnings reports often impact stock prices as they reveal a company's financial health and profitability.\"\n      },\n      {\n        \"trend\": \"Delivery Numbers\",\n        \"description\": \"Numerous posts are focused on delivery statistics, likely related to product shipments or service completions.\",\n        \"significance\": \"Strong delivery numbers can signal operational success and drive investor confidence.\"\n      }\n    ],\n    \"influential_voices\": [\n      {\n        \"username\": \"@elonmusk\",\n        \"key_message\": \"Highlighted positive outlook and potential growth, particularly tied to operational performance.\",\n        \"impact\": \"As a widely followed and influential figure, Elon Musk's comments can sway market sentiment significantly.\"\n      }\n    ],\n    \"market_signals\": [\n      {\n        \"signal\": \"Majority bullish sentiment\",\n        \"implication\": \"Market participants are optimistic about near-future performance.\",\n        \"action_consideration\": \"Students and new traders might research whether optimistic sentiment aligns with financial fundamentals before making decisions.\"\n      },\n      {\n        \"signal\": \"Focus on earnings and deliveries\",\n        \"implication\": \"Upcoming reports/data releases could be major price movers.\",\n        \"action_consideration\": \"Monitor official announcements and compare them to expectations.\"\n      }\n    ],\n    \"learning_takeaways\": [\n      \"Social media sentiment can provide early signals on market mood, but it should not be the only factor for decisions.\",\n      \"Key influencers like @elonmusk often shape public opinion\u2014students should learn to identify credible sources.\",\n      \"Understanding why topics like earnings and deliveries matter helps interpret market reactions.\"\n    ],\n    \"data_summary\": {\n      \"total_tweets_analyzed\": 150,\n      \"sentiment_distribution\": \"62% bullish, 38% bearish/neutral\",\n      \"analysis_period\": \"Recent Period (Exact dates not specified)\"\n    },\n    \"recommendations\": \"Students should use social media sentiment as a supplementary tool. Cross-check bullish trends with company reports and news. Always question whether optimism is justified by data, and learn how influential voices affect the crowd\u2019s psychology. Practice tracking trending topics, such as earnings and delivery numbers, to understand how they relate to actual stock movements. For a clearer view, create simple charts showing changes in sentiment and tweet volumes over time.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Report Generator Agent\",\n    \"timestamp\": \"2024-06-10T12:00:00Z\"\n  }\n}"
+}

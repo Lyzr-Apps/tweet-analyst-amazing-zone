@@ -1,0 +1,190 @@
+{
+  "agent_name": "Sentiment Analyzer Agent",
+  "agent_id": "6986eea295535c4535914048",
+  "agent_purpose": "sentiment_analysis",
+  "description": "Analyzes tweet sentiment and returns comprehensive analysis including overall sentiment, breakdown percentages, trending topics, key influencers, market signals, and notable tweets. Returns JSON with status, result object, and metadata including tweets_analyzed count.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "overall_sentiment": "string",
+      "sentiment_score": "number",
+      "sentiment_breakdown": {
+        "bullish_count": "number",
+        "bearish_count": "number",
+        "neutral_count": "number",
+        "bullish_percentage": "number",
+        "bearish_percentage": "number",
+        "neutral_percentage": "number"
+      },
+      "trending_topics": [
+        "string"
+      ],
+      "key_influencers": [
+        {
+          "username": "string",
+          "sentiment": "string",
+          "reach": "number"
+        }
+      ],
+      "market_signals": [
+        "string"
+      ],
+      "notable_tweets": [
+        {
+          "text": "string",
+          "author": "string",
+          "sentiment": "string",
+          "engagement": "number"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "tweets_analyzed": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "overall_sentiment": "BULLISH",
+      "sentiment_score": 0.68,
+      "sentiment_breakdown": {
+        "bullish_count": 142,
+        "bearish_count": 58,
+        "neutral_count": 50,
+        "bullish_percentage": 56.8,
+        "bearish_percentage": 23.2,
+        "neutral_percentage": 20.0
+      },
+      "trending_topics": [
+        "#TechStocks",
+        "#EarningsSeason",
+        "#FedPolicy",
+        "AI Revolution",
+        "Semiconductor Shortage"
+      ],
+      "key_influencers": [
+        {
+          "username": "TechInvestorPro",
+          "sentiment": "BULLISH",
+          "reach": 145000
+        },
+        {
+          "username": "MarketAnalystDaily",
+          "sentiment": "NEUTRAL",
+          "reach": 98000
+        },
+        {
+          "username": "BearishTrader22",
+          "sentiment": "BEARISH",
+          "reach": 67000
+        }
+      ],
+      "market_signals": [
+        "Strong institutional buying interest in tech sector",
+        "Increasing positive sentiment around AI-related stocks",
+        "Volume surge detected in semiconductor stocks",
+        "Retail investor optimism rising - potential overheating warning"
+      ],
+      "notable_tweets": [
+        {
+          "text": "Major breakout alert! Tech stocks showing unprecedented strength with AI adoption accelerating. $NVDA $MSFT $GOOGL looking prime for continuation. #TechStocks #BullMarket",
+          "author": "TechInvestorPro",
+          "sentiment": "BULLISH",
+          "engagement": 2847
+        },
+        {
+          "text": "Cautiously optimistic on earnings season. Beat rate at 72% so far, but guidance remains mixed. Market digesting Fed commentary. Watching $SPY levels closely.",
+          "author": "MarketAnalystDaily",
+          "sentiment": "NEUTRAL",
+          "engagement": 1523
+        },
+        {
+          "text": "Valuation concerns mounting. P/E ratios stretched beyond historical norms. Rate environment still restrictive. Taking profits here. $QQQ distribution pattern forming.",
+          "author": "BearishTrader22",
+          "sentiment": "BEARISH",
+          "engagement": 891
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Sentiment Analyzer Agent",
+      "timestamp": "2025-01-15T10:30:45.123Z",
+      "tweets_analyzed": 250
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:54:03.465335",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "overall_sentiment": "BULLISH",
+      "sentiment_score": 0.68,
+      "sentiment_breakdown": {
+        "bullish_count": 142,
+        "bearish_count": 58,
+        "neutral_count": 50,
+        "bullish_percentage": 56.8,
+        "bearish_percentage": 23.2,
+        "neutral_percentage": 20.0
+      },
+      "trending_topics": [
+        "#TechStocks",
+        "#EarningsSeason",
+        "#FedPolicy",
+        "AI Revolution",
+        "Semiconductor Shortage"
+      ],
+      "key_influencers": [
+        {
+          "username": "TechInvestorPro",
+          "sentiment": "BULLISH",
+          "reach": 145000
+        },
+        {
+          "username": "MarketAnalystDaily",
+          "sentiment": "NEUTRAL",
+          "reach": 98000
+        },
+        {
+          "username": "BearishTrader22",
+          "sentiment": "BEARISH",
+          "reach": 67000
+        }
+      ],
+      "market_signals": [
+        "Strong institutional buying interest in tech sector",
+        "Increasing positive sentiment around AI-related stocks",
+        "Volume surge detected in semiconductor stocks",
+        "Retail investor optimism rising - potential overheating warning"
+      ],
+      "notable_tweets": [
+        {
+          "text": "Major breakout alert! Tech stocks showing unprecedented strength with AI adoption accelerating. $NVDA $MSFT $GOOGL looking prime for continuation. #TechStocks #BullMarket",
+          "author": "TechInvestorPro",
+          "sentiment": "BULLISH",
+          "engagement": 2847
+        },
+        {
+          "text": "Cautiously optimistic on earnings season. Beat rate at 72% so far, but guidance remains mixed. Market digesting Fed commentary. Watching $SPY levels closely.",
+          "author": "MarketAnalystDaily",
+          "sentiment": "NEUTRAL",
+          "engagement": 1523
+        },
+        {
+          "text": "Valuation concerns mounting. P/E ratios stretched beyond historical norms. Rate environment still restrictive. Taking profits here. $QQQ distribution pattern forming.",
+          "author": "BearishTrader22",
+          "sentiment": "BEARISH",
+          "engagement": 891
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Sentiment Analyzer Agent",
+      "timestamp": "2025-01-15T10:30:45.123Z",
+      "tweets_analyzed": 250
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "workflow_name": "Stock Market Analysis Hub",
+  "description": "Manager-Subagent pattern for comprehensive stock market analysis using Twitter sentiment data",
+  "version": "1.0.0",
+  "pattern": "Manager-Subagent",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Market Analysis Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "market_coordinator",
+      "type": "Agent",
+      "label": "Market Analysis Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6986eeeb1b20cb762a3de025",
+      "agent_name": "Market Analysis Coordinator",
+      "agent_type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "tweet_collector",
+      "type": "Agent",
+      "label": "Tweet Collector Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986ee8914a9517b94c5d26e",
+      "agent_name": "Tweet Collector Agent",
+      "agent_type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "integrations": ["Twitter (TWITTER_RECENT_SEARCH)"]
+    },
+    {
+      "id": "sentiment_analyzer",
+      "type": "Agent",
+      "label": "Sentiment Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986eea295535c4535914048",
+      "agent_name": "Sentiment Analyzer Agent",
+      "agent_type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    {
+      "id": "report_generator",
+      "type": "Agent",
+      "label": "Report Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986eec7a2547cc9271e7d1b",
+      "agent_name": "Report Generator Agent",
+      "agent_type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "market_coordinator"
+    },
+    {
+      "source": "market_coordinator",
+      "target": "tweet_collector"
+    },
+    {
+      "source": "market_coordinator",
+      "target": "sentiment_analyzer"
+    },
+    {
+      "source": "market_coordinator",
+      "target": "report_generator"
+    },
+    {
+      "source": "report_generator",
+      "target": "output_node"
+    }
+  ],
+  "agents": {
+    "manager": {
+      "agent_id": "6986eeeb1b20cb762a3de025",
+      "name": "Market Analysis Coordinator",
+      "role": "Market Analysis Workflow Manager",
+      "managed_agents": [
+        "6986ee8914a9517b94c5d26e",
+        "6986eea295535c4535914048",
+        "6986eec7a2547cc9271e7d1b"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6986ee8914a9517b94c5d26e",
+        "name": "Tweet Collector Agent",
+        "role": "Twitter Data Collection Specialist",
+        "tools": ["Twitter (TWITTER_RECENT_SEARCH)"]
+      },
+      {
+        "agent_id": "6986eea295535c4535914048",
+        "name": "Sentiment Analyzer Agent",
+        "role": "Market Sentiment Analysis Expert"
+      },
+      {
+        "agent_id": "6986eec7a2547cc9271e7d1b",
+        "name": "Report Generator Agent",
+        "role": "Financial Report Writer and Insights Communicator"
+      }
+    ]
+  },
+  "integrations": [
+    {
+      "name": "Twitter",
+      "tool_source": "composio",
+      "actions": ["TWITTER_RECENT_SEARCH"],
+      "used_by": "Tweet Collector Agent"
+    }
+  ],
+  "created_at": "2026-02-07T00:00:00.000Z",
+  "status": "active"
+}
